@@ -25,7 +25,7 @@ their size, and only `.cols`, `.split`-style grids or an element with `.grow` ta
 on the right, the finding as a full sentence, the plot, a hairline, a grey `.method` line (what was
 measured, the window, n, the source).
 
-**Summary grid.** 12 columns, 14px gutter, 28px radius. One hero cell (`.bc.hero`, about 12 to 25% of
+**Summary grid.** 12 columns, 16px gutter, 28px radius. One hero cell (`.bc.hero`, about 12 to 25% of
 the area, the slide's ink block) holding the title. Every other cell holds one thing: a number with a
 label of five words or fewer (the number pinned to the bottom, a micro label at the top), an icon disc
 with a label, one small chart, or one statement (`.st`). No body copy. At most one cell on a colour

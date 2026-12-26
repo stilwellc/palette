@@ -13,36 +13,36 @@
 /* layout glue and sizing only: colours and faces come from the stylesheet tokens */
 body.doc.a4 .page{padding:13mm 17mm 13mm;gap:0}
 .top{display:flex;justify-content:space-between;align-items:center}
-.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:28px}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:32px}
 .hero h1{white-space:nowrap}
 .hero .lede{margin-top:16px;max-width:430px}
-.cols2{display:grid;grid-template-columns:1fr 216px;gap:34px;margin-top:30px;align-items:stretch}
+.cols2{display:grid;grid-template-columns:1fr 216px;gap:32px;margin-top:32px;align-items:stretch}
 .col{display:flex;flex-direction:column;min-width:0}
 .col.side{justify-content:space-between}
 /* course: a head row over ruled dish rows */
-.course+.course{margin-top:26px}
+.course+.course{margin-top:24px}
 .col.main{justify-content:space-between}.col.main .course+.course{margin-top:0}
-.chd{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:9px;border-bottom:1px solid var(--ink)}
+.chd{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:8px;border-bottom:1px solid var(--ink)}
 .chd h2{font:600 21px/1 var(--f-sans);letter-spacing:-.028em}
 .chd span{font:400 11px/1 var(--f-mono);color:var(--ink-3)}
-.dish{padding:7px 0 8px;border-bottom:1px solid var(--line)}
+.dish{padding:8px 0 8px;border-bottom:1px solid var(--line)}
 .dish .ln{display:flex;align-items:center;gap:8px}
-.dish .ln b{font:600 15.5px/1.2 var(--f-sans);letter-spacing:-.018em;white-space:nowrap}
+.dish .ln b{font:600 15px/1.2 var(--f-sans);letter-spacing:-.018em;white-space:nowrap}
 .dish .ln>i{flex:1;height:3px;background:var(--dots);min-width:18px}
 .dish .ln em{font:500 13px/1 var(--f-mono);font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
-.dish p{font-size:12.5px;line-height:1.4;color:var(--ink-3);margin-top:2px}
-.dish .tagx{height:16px;padding:0 4px;font-size:9.5px}
-.dish.s{padding:8px 0}.dish.s .ln b{font-weight:500;font-size:13.5px}.dish.s .ln em{font-size:12px}
+.dish p{font-size:12px;line-height:1.4;color:var(--ink-3);margin-top:2px}
+.dish .tagx{height:16px;padding:0 4px;font-size:11px}
+.dish.s{padding:8px 0}.dish.s .ln b{font-weight:500;font-size:13px}.dish.s .ln em{font-size:12px}
 .dish.s .ln small{font:400 11px/1 var(--f-mono);color:var(--ink-3)}
 .set{margin-bottom:0}
 .set .ph2{display:flex;justify-content:space-between;align-items:flex-start}
-.legend{display:grid;gap:6px;font-size:11.5px;line-height:1.4;color:var(--ink-3)}
-.legend .keys{display:grid;grid-template-columns:auto auto;justify-content:start;gap:6px 18px;align-items:center}
-.legend .keys span{display:inline-flex;align-items:center;gap:5px}
-.legend .tagx{height:16px;padding:0 4px;font-size:9.5px}
+.legend{display:grid;gap:6px;font-size:11px;line-height:1.4;color:var(--ink-3)}
+.legend .keys{display:grid;grid-template-columns:auto auto;justify-content:start;gap:6px 20px;align-items:center}
+.legend .keys span{display:inline-flex;align-items:center;gap:6px}
+.legend .tagx{height:16px;padding:0 4px;font-size:11px}
 .foot2{margin-top:auto;padding-top:24px}
-.plate.wide{display:grid;width:100%;grid-template-columns:auto 1fr;align-items:start;gap:44px}
-.plate.wide .ph{display:grid;gap:9px;justify-content:start}
+.plate.wide{display:grid;width:100%;grid-template-columns:auto 1fr;align-items:start;gap:48px}
+.plate.wide .ph{display:grid;gap:8px;justify-content:start}
 .plate.wide .pc{grid-template-columns:auto auto auto auto;justify-content:space-between;gap:2px 16px}.plate.wide .pc div{white-space:nowrap}
 </style>
 <script src="../assets/charts.js"></script>
@@ -60,7 +60,7 @@ body.doc.a4 .page{padding:13mm 17mm 13mm;gap:0}
   <div class="hero">
     <div>
       <span class="micro">Dinner, week of 9 November</span>
-      <h1 class="h-hero" style="font-size:54px;margin-top:14px">Autumn dinner.<br><em>Roots, smoke, orchard.</em></h1>
+      <h1 class="h-hero" style="font-size:56px;margin-top:16px">Autumn dinner.<br><em>Roots, smoke, orchard.</em></h1>
     </div>
     <i class="orbx moss" data-seed="4" style="--o:104px;margin-bottom:6px"></i>
   </div>
@@ -105,7 +105,7 @@ body.doc.a4 .page{padding:13mm 17mm 13mm;gap:0}
         <div class="ph2"><span class="micro">Set menu</span><i class="ic" data-i="clock" style="--ic:16px;opacity:.6"></i></div>
         <b>48<small>per person</small></b>
         <p>Five plates chosen by the kitchen, for the whole table. Allow two hours.</p>
-        <p style="margin-top:10px;padding-top:10px;border-top:1px solid rgba(251,248,241,.18)">Add four paired glasses for 26.</p>
+        <p style="margin-top:12px;padding-top:12px;border-top:1px solid rgba(251,248,241,.18)">Add four paired glasses for 26.</p>
       </div>
 
       <div class="course">
