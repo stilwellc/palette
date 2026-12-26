@@ -675,7 +675,7 @@
       set('paper', paper); set('ink', ink); set('paper-2', dark ? mix(paper, ink, .055) : mix(paper, '#ffffff', .5));
       set('ground-2', mix(paper, ink, dark ? .03 : .035)); set('tray', mix(paper, ink, dark ? .1 : .05));
       set('band', `linear-gradient(120deg,${mix(paper, ink, .08)} 0%,${mix(paper, ink, .05)} 45%,${mix(paper, t.signal || ink, .12)} 100%)`);
-      [['n1', 0], ['n2', .28], ['n3', .5], ['n4', .7], ['n5', .85], ['n6', .92], ['ink-2', .27], ['ink-3', .36], ['ink-soft', .52]].forEach(([k, m]) => set(k, mix(ink, paper, m)));
+      [['n1', 0], ['n2', .28], ['n3', .5], ['n4', .7], ['n5', .85], ['n6', .92], ['ink-2', .27], ['ink-3', .36], ['ink-soft', .48]].forEach(([k, m]) => set(k, mix(ink, paper, m)));
     }
     if (t.signal) set('signal', t.signal);
     if (t.paper || t.ink || t.signal) {   // atmosphere, cells and orbs follow the brand too

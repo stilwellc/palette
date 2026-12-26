@@ -20,7 +20,7 @@ Classes live in `assets/ui.css`; charts in `assets/charts.js`.
    colour its number (`b.high`).
 6. **Neutral until grouped.** A single series is ink. Severity colours appear when the view is split
    by severity, never as decoration.
-7. **Density:** 13.5–14px UI text, 34px nav rows, 32px controls, rows about 56px (two lines) or
+7. **Density:** 13–14px UI text, 34px nav rows, 32px controls, rows about 56px (two lines) or
    `.rows.dense` for tables. Ids, paths and counts in Geist Mono.
 
 ## Shell

@@ -7,15 +7,15 @@
 <html><head><meta charset="utf-8"><title>Spec sheet</title>
 <link rel="stylesheet" href="../assets/style.css">
 <style>@page{size:1600px 1000px;margin:0}
-body.graphic .canvas{padding:36px 48px 28px;gap:12px}
+body.graphic .canvas{padding:40px 48px 32px;gap:12px}
 /* the sheet: one ink outline, hairline dividers, no cards */
 .sheet{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:424px 1fr 352px;grid-template-rows:auto 1fr auto;
   border-radius:10px;box-shadow:inset 0 0 0 1px var(--ink)}
 .sheet>*{min-width:0;min-height:0}
-.hd{grid-column:1/-1;display:flex;align-items:center;gap:20px;padding:15px 28px;border-bottom:1px solid var(--line-2)}
+.hd{grid-column:1/-1;display:flex;align-items:center;gap:20px;padding:16px 32px;border-bottom:1px solid var(--line-2)}
 .hd .mid{margin:0 auto 0 8px;padding-left:20px;border-left:1px solid var(--line-2);font-size:13px;color:var(--ink-3)}
 .hd .code{font-size:13px}
-.cellp{padding:24px 28px;display:flex;flex-direction:column}
+.cellp{padding:24px 32px;display:flex;flex-direction:column}
 .cellp+.cellp{border-left:1px solid var(--line-2)}
 .ch2{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .ch2>span:last-child:not(.legend4){font:400 11px/1 var(--f-mono);color:var(--ink-3)}
@@ -24,12 +24,12 @@ body.graphic .canvas{padding:36px 48px 28px;gap:12px}
 /* left: name, headline, specs, plate */
 .name{display:flex;align-items:baseline;gap:12px;font:600 19px/1 var(--f-sans);letter-spacing:-.02em}
 .name .code{font-size:19px}
-.hl{font:600 58px/.96 var(--f-sans);letter-spacing:-.047em;margin-top:18px}
+.hl{font:600 56px/.96 var(--f-sans);letter-spacing:-.047em;margin-top:20px}
 .hl em{font-style:normal;color:var(--ink-soft)}
-.dek{font-size:16px;line-height:1.45;color:var(--ink-2);margin-top:16px;max-width:350px}
-.spec{margin-top:22px}
-.spec>div{padding:13px 0 14px}
-.spec b{font-size:19px} .spec span{font-size:13.5px}
+.dek{font-size:15px;line-height:1.45;color:var(--ink-2);margin-top:16px;max-width:350px}
+.spec{margin-top:24px}
+.spec>div{padding:12px 0 16px}
+.spec b{font-size:19px} .spec span{font-size:13px}
 .plate{margin-top:auto;align-self:stretch}
 /* centre: the drawing */
 .draw{position:relative;width:680px;height:560px;margin:auto}
@@ -39,25 +39,25 @@ body.graphic .canvas{padding:36px 48px 28px;gap:12px}
 .draw svg text{fill:var(--ink-3);stroke:none;font:400 11px var(--f-mono)}
 .draw .keyg{position:absolute;--d:28px;margin:-14px 0 0 -14px;background:var(--paper)}
 .keys{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;border-top:1px solid var(--line-2);padding-top:16px}
-.keys>div{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;align-items:start;align-content:start}
+.keys>div{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start;align-content:start}
 .keys .keyg{--d:26px;grid-row:span 2;align-self:start}
-.keys b{font:600 13.5px/1.2 var(--f-sans);letter-spacing:-.012em} .keys span:not(.keyg){font-size:13px;line-height:1.25;color:var(--ink-3)}
+.keys b{font:600 13px/1.2 var(--f-sans);letter-spacing:-.012em} .keys span:not(.keyg){font-size:13px;line-height:1.25;color:var(--ink-3)}
 /* right: readouts */
 .ro{padding:0;display:grid;grid-template-rows:auto auto auto auto 1fr}
-.ro>div{padding:18px 26px 16px}
+.ro>div{padding:20px 24px 16px}
 .ro>div+div{border-top:1px solid var(--line-2)}
-.ro h4{font:600 16px/1.25 var(--f-sans);letter-spacing:-.018em;margin:9px 0 10px}
+.ro h4{font:600 15px/1.25 var(--f-sans);letter-spacing:-.018em;margin:8px 0 12px}
 .ro .cap{font-size:13px;line-height:1.4;color:var(--ink-3);margin-top:8px}
-.mx{display:flex;align-items:flex-end;gap:18px}
-.mx p{font-size:13px;line-height:1.4;color:var(--ink-3)} .mx p b{display:block;font:600 16px/1.25 var(--f-sans);letter-spacing:-.018em;color:var(--ink)}
+.mx{display:flex;align-items:flex-end;gap:20px}
+.mx p{font-size:13px;line-height:1.4;color:var(--ink-3)} .mx p b{display:block;font:600 15px/1.25 var(--f-sans);letter-spacing:-.018em;color:var(--ink)}
 .ro .vers>div{padding:8px 0} .ro .vers>div:last-child{border-bottom:0}
 .ro .vers .nt{font:400 13px/1 var(--f-sans);color:var(--ink-2)} .ro .vers b{width:26px}
 /* foot: the I/O row */
-.io{grid-column:1/-1;display:grid;grid-template-columns:368px 1fr;gap:56px;align-items:center;padding:16px 28px 17px;border-top:1px solid var(--line-2)}
-.io h4{font:600 16px/1.25 var(--f-sans);letter-spacing:-.018em;margin-top:7px}
+.io{grid-column:1/-1;display:grid;grid-template-columns:368px 1fr;gap:56px;align-items:center;padding:16px 32px 16px;border-top:1px solid var(--line-2)}
+.io h4{font:600 15px/1.25 var(--f-sans);letter-spacing:-.018em;margin-top:8px}
 .io .ports{display:flex;gap:6px;width:100%}
 .io .ports i{flex:1;height:8px;border-radius:2px} .io .ports i.g2{background:var(--n3)}
-.io .pl{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:9px;font:400 11px/1.35 var(--f-mono);color:var(--ink-3)}
+.io .pl{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:8px;font:400 11px/1.35 var(--f-mono);color:var(--ink-3)}
 .io .pl b{display:block;font:600 13px/1.3 var(--f-sans);letter-spacing:-.01em;color:var(--ink)}
 .fine{display:flex;justify-content:space-between;font-size:13px;line-height:1;color:var(--ink-3);padding:0 2px}
 </style>

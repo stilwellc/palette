@@ -24,7 +24,7 @@ severity.
 | ink | `#1c1917` | headlines, primary marks |
 | ink-2 | `#57514a` | body text, ledes |
 | ink-3 | `#6a6358` | captions, axis text, eyebrows |
-| ink-soft | `#8f877b` | the grey second clause of a headline (`<em>`) |
+| ink-soft | `#867e72` | the grey second clause of a headline (`<em>`) |
 | line / line-2 | rgba(36,30,21,.10 / .18) | hairlines; line-2 for strip borders |
 | chip | rgba(36,30,21,.07) | Fig. pills, refs |
 | Critical | `#4a2c17` | deep brown |
@@ -40,18 +40,88 @@ values, small codes). Both ship in `assets/fonts/`. Numbers are tabular.
 
 ## Type scale
 
+Every size is a step on the type ramp (see "Spacing, type and grid" below).
+
 | Role | Slides / graphic | Doc (letter) |
 |---|---|---|
-| Hero headline `.h-hero` | 112px / 600 / -0.045em / lh .96 | 66–76px |
-| Slide headline `.h-slide` | 72px (60 for long ones) | n/a |
-| Part title `.h-part` | 88px / -0.05em | 46px |
+| Hero headline `.h-hero` | 112px / 600 / -0.045em / lh .96 | 72px |
+| Slide headline `.h-slide` | 72px (64 for long ones) | n/a |
+| Part title `.h-part` | 88px / -0.05em | 48px |
 | Section `.h-sec` | 40px / -0.032em | 28px |
 | Lede `.lede` | 21px, ink-2 | 17px |
-| Figure title `.card h3` | 21px / 600 | 16px |
-| Body, sub, note | 15px, ink-2 | 12.5–13px |
-| KPI number `.tiles b` | 40px / 500 | 30px |
-| Eyebrow, caption | 13px / 500, ink-3 | 11.5px |
+| Figure title `.card h3` | 21px / 600 | 15px |
+| Body, sub, note | 15px, ink-2 | 12 to 13px |
+| KPI number `.tiles b` | 40px / 500 | 28px |
+| Eyebrow, caption | 13px / 500, ink-3 | 11 to 12px |
 | Axis ticks | 11px Geist Mono, ink-3 | same |
+
+## Spacing, type and grid
+
+Every padding, margin, gap and font size sits on one of two scales. `node scripts/scale.mjs`
+checks the stylesheets, templates and examples; run it on a page you build too
+(`node scripts/scale.mjs my-page.html`), and `--fix` snaps any stray value to the nearest step.
+Line heights, radii, positions and chart units are not checked.
+
+**Spacing** is a 4px base with an 8px rhythm, also available as tokens (`var(--sp-16)`):
+
+| Step | Use |
+|---|---|
+| 2, 4, 6 | inside a control: icon to its label, a badge's padding, a chip's inner gap. 2 and 6 are for icons only |
+| 8, 12 | inside a component: label to number, title to sub line, list rows |
+| 16, 20, 24 | between components: card padding, gutters between cards, a chart to its note |
+| 32, 40, 48 | between groups: a headline block to the cards, one band of a page to the next |
+| 56, 64, 80, 96, 128 | page margins and the breaks between sections of a long page |
+
+Three rules come with it:
+* **Closer means related.** The space inside a group is always smaller than the space around
+  it. A caption sits 8 from its chart and 24 from the next card, never the same distance from both.
+* **Repeat the step.** Siblings get the same gap: every card in a row, every row in a list. Vary the
+  step only to say something (a larger break before a new section).
+* **Size steps up by role, not by eye.** If a gap looks wrong, move it one step on the scale. Do not
+  invent a 14 or a 22.
+
+**Type** has 11 text steps and display steps above them:
+
+| Steps | Use |
+|---|---|
+| 11, 12, 13 | axis ticks, captions, eyebrows, table heads, footnotes. 11 is the floor on any page |
+| 14, 15 | body and UI text. 15 on slides and graphics, 13 to 14 in a doc or a dense UI |
+| 17, 19, 21 | ledes, figure titles, card titles |
+| 24, 28, 32, 40, 48 | section heads, KPI numbers, slide headlines on a dense slide |
+| 56, 64, 72, 88, 112, larger | hero and part headlines, the one big number |
+
+A page uses at most five sizes below 24px. Line heights stay with the role: 1.4 to 1.6 for text you
+read, about 1.25 for titles, under 1 for display headlines.
+
+**Grid.** Align blocks to a column grid, then space what is inside them with the scale.
+
+| Format | Columns | Gutter | Margin |
+|---|---|---|---|
+| doc (letter, A4) | 12 | 16 | 48 top and bottom, 56 sides |
+| slides, graphic | 12 | 24 | 56 top, 80 sides, 48 bottom |
+| dashboard (1440) | 24 | 16 | 32 inside the main area |
+| landing (1440) | 12 | 24 | `.wrap`: 1120 wide, at least 48 each side |
+| mobile (390) | 4 | 12 | 16 |
+
+`.g12` and `.g24` are those grids; children take `.sp-N` to span N columns (`<div class="g24"><div
+class="sp-16">chart</div><div class="sp-8">list</div></div>`). A dashboard row holds one to four
+cards. Use 24 columns where cards need thirds and quarters side by side (8 + 8 + 8, 6 + 6 + 12).
+
+**Numbers and tables.**
+* Figures are tabular (`.num`, tables, tiles and chart text already are). Right-align a numeric
+  column, and its head, so digits line up.
+* Thousands take a comma (`12,480`). A unit follows the number, small and grey (`48 <small>days</small>`).
+  A percent sits on the number (`12.3%`).
+* An empty cell is a single hyphen in ink-3, never blank and never "0" unless it is zero.
+* Dates are `12 Nov 2026` in prose and `2026-11-12` in tables and data.
+
+**Contrast.** Text under 24px (19px if 600) needs 4.5:1 against what it sits on; larger text and the
+marks a reader must see need 3:1. On paper: ink, ink-2 and ink-3 pass for any text. ink-soft
+(3.5:1) is only for the grey clause of a headline, 24px and up. n4 to n6 are for context marks,
+gridlines and fills that are explained some other way, never the only carrier of a meaning.
+`scripts/render.sh` fails a page that breaks the text rule.
+
+**Targets.** In a live page every control is at least 24px tall; on mobile, 44px.
 
 ## Headline pattern
 

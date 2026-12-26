@@ -14,8 +14,8 @@
 <section class="page">
   <div class="orb o1"></div><div class="orb o2"></div>
   <div class="mast"><span class="mark"><i></i>Acme Application Security</span><span>Quarter in review</span><span class="pill">Data as of Sep 30, 2026</span></div>
-  <div class="rel" style="margin-top:22px"><span class="tag">Q3 2026</span></div>
-  <h1 class="h-hero rel" style="font-size:66px">265 found. 79 fixed.<br><em>296 still open.</em></h1>
+  <div class="rel" style="margin-top:24px"><span class="tag">Q3 2026</span></div>
+  <h1 class="h-hero rel" style="font-size:64px">265 found. 79 fixed.<br><em>296 still open.</em></h1>
   <p class="lede rel">What we found, what we fixed, and where the backlog is heading.</p>
   <div class="tiles rel" style="--cols:3">
     <div><b>72%</b><span>of ticketed findings fixed by day 90</span><small>High and Critical get tickets</small></div>
@@ -55,9 +55,9 @@
   <div class="foot"><span>Acme Application Security</span><span>2</span></div>
 </section>
 
-<section class="page">
+<section class="page" style="gap:12px">
   <span class="crumbs">Reports <span>/</span> <b>Remediation brief</b></span>
-  <h2 class="h-sec" style="font-size:34px;letter-spacing:-.04em">Highs close in 13 days. <em>July took 38.</em></h2>
+  <h2 class="h-sec" style="font-size:32px;letter-spacing:-.04em">Highs close in 13 days. <em>July took 38.</em></h2>
   <div class="meta"><div><small>Prepared by</small><span>Application Security</span></div><div><small>Period</small><span>Jul 1 to Sep 30, 2026</span></div><div><small>Data as of</small><span>Sep 30, 2026</span></div><div><small>Scope</small><span>212 repos, 4 scanners</span></div></div>
   <div class="drule"></div>
   <div class="summary" style="border:0;padding:0"><h2>Summary</h2><ul>
@@ -99,7 +99,7 @@ AS.dots('#d1', {W: 690, H: 170, r: 2.6, groups: [
   {label: 'Mobile', items: mk(27, {medium: .12}, .07)},
   {label: 'Availability', items: mk(17, {}, .06)},
   {label: 'Exposure', items: mk(12, {high: .25, medium: .25}, .17)}]});
-AS.bars('#d2', {W: 640, H: 174, cats: ['<2w', '2w–1m', '1–2m', '2–3m', '3–4m'], xLabel: 'age of the open finding', series: [
+AS.bars('#d2', {W: 640, H: 166, cats: ['<2w', '2w–1m', '1–2m', '2–3m', '3–4m'], xLabel: 'age of the open finding', series: [
   {name: 'Low', color: 'low', values: [4, 6, 3, 7, 73]},
   {name: 'Medium', color: 'medium', values: [19, 8, 47, 18, 35]},
   {name: 'High', color: 'high', values: [10, 16, 22, 25, 2]},

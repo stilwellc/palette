@@ -5,15 +5,15 @@
 <link rel="stylesheet" href="../assets/style.css">
 <style>@page{size:1600px 1000px;margin:0}
 .cat{display:grid;grid-template-columns:repeat(var(--cols,3),1fr);gap:16px;flex:1;min-height:0}
-.cat .card{padding:20px 22px 18px;border-radius:20px;display:flex;flex-direction:column;box-shadow:var(--ring);border:0}
-.cat .card h3{font-size:16px;margin:8px 0 2px}.cat .card .sub{font-size:12.5px;margin-bottom:12px}
+.cat .card{padding:20px 24px 20px;border-radius:20px;display:flex;flex-direction:column;box-shadow:var(--ring);border:0}
+.cat .card h3{font-size:15px;margin:8px 0 2px}.cat .card .sub{font-size:12px;margin-bottom:12px}
 .cat .plot{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}.cat .plot>svg{width:100%;height:100%;max-height:var(--mh,100%)}</style>
 <script src="../assets/charts.js"></script>
 <script src="../assets/check.js"></script>
 </head>
 <body class="slides" style="width:1600px">
 
-<section class="slide" style="height:1000px;padding:44px 56px 36px;gap:16px">
+<section class="slide" style="height:1000px;padding:48px 56px 40px;gap:16px">
   <div class="mast"><span class="mark"><i></i>palette</span><span>Chart catalogue, 1 of 2</span><span class="pill">Sample data</span></div>
   <div class="cat" style="--cols:3">
     <div class="card"><span class="micro">AS.bench</span><h3>The new build is 2.4x the old one</h3><p class="sub">Requests per second, same hardware</p><div class="plot" id="a1"></div></div>
@@ -26,7 +26,7 @@
   <div class="foot"><span>One mark carries the claim. Everything else is ink grey.</span><span>1</span></div>
 </section>
 
-<section class="slide" style="height:1000px;padding:44px 56px 36px;gap:16px">
+<section class="slide" style="height:1000px;padding:48px 56px 40px;gap:16px">
   <div class="mast"><span class="mark"><i></i>palette</span><span>Chart catalogue, 2 of 2</span><span class="pill">Sample data</span></div>
   <div class="cat" style="--cols:4;grid-template-rows:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr)">
     <div class="card"><span class="micro">AS.donut</span><h3>Two thirds renewed</h3><p class="sub">Contracts due this quarter</p><div class="plot" id="b1"></div></div>
@@ -36,7 +36,7 @@
     <div class="card" style="grid-column:span 2"><span class="micro">AS.stepgrid</span><h3>Two missed releases in 24 weeks</h3><p class="sub">One cell is one week. Signal marks a miss.</p><div class="plot" id="b5"></div></div>
     <div class="card" style="grid-column:span 2"><span class="micro">AS.gantt</span><h3>Billing ships before the mobile beta</h3><p class="sub">2027 roadmap by quarter</p><div class="plot" id="b6"></div></div>
     <div class="card"><span class="micro">AS.bullet</span><h3>Two of three targets met</h3><p class="sub">Tick is the target</p><div class="plot" id="b7"></div></div>
-    <div class="card"><span class="micro">AS.spark</span><h3>Inline trend</h3><p class="sub">For a table cell or a tile</p><div class="plot" style="flex-direction:column;gap:14px" id="b8"></div></div>
+    <div class="card"><span class="micro">AS.spark</span><h3>Inline trend</h3><p class="sub">For a table cell or a tile</p><div class="plot" style="flex-direction:column;gap:16px" id="b8"></div></div>
   </div>
   <div class="foot"><span>Signal colour appears once per view, on the mark that matters.</span><span>2</span></div>
 </section>

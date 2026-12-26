@@ -29,37 +29,37 @@
 <style>@page{size:8.5in 11in;margin:0}
 /* headline row: the word on the left, the number on its baseline at the right */
 .ihead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:2px}
-.ihead .no{display:grid;gap:7px;justify-items:end;padding-bottom:9px}
+.ihead .no{display:grid;gap:8px;justify-items:end;padding-bottom:8px}
 .ihead .code{font-size:17px}
 /* meta: four columns on one grid so the dates line up with the table below */
 .imeta{display:grid;grid-template-columns:1.45fr 1fr 1fr 1.3fr;gap:0 24px}
 .imeta>div span em{display:block;font-style:normal;font-weight:400;color:var(--ink-3)}
-.imeta .tagx{display:flex;width:max-content;margin-top:5px}
+.imeta .tagx{display:flex;width:max-content;margin-top:6px}
 /* line items: mono numbers on the right, a grey sub-line under each description */
 .items{margin-top:2px}
-.items th{font:600 10px/1.2 var(--f-sans);letter-spacing:.07em;text-transform:uppercase;padding-bottom:9px;border-bottom-color:var(--ink)}
+.items th{font:600 11px/1.2 var(--f-sans);letter-spacing:.07em;text-transform:uppercase;padding-bottom:8px;border-bottom-color:var(--ink)}
 .items td{padding:6px 12px 6px 0;vertical-align:top}
 .items td:first-child{font-size:13px;letter-spacing:-.012em}
 .items td small{display:block;font-size:11px;font-weight:400;color:var(--ink-3);margin-top:2px;letter-spacing:0}
 .items .r{font:400 12px/1.5 var(--f-mono);padding-right:0;white-space:nowrap}
-.items th.r{font:600 10px/1.2 var(--f-sans)}
+.items th.r{font:600 11px/1.2 var(--f-sans)}
 .items td.r:last-child{color:var(--ink);font-weight:500}
 .items col.q{width:86px}.items col.rt{width:110px}.items col.a{width:124px}
 /* settle row: plate left, sums right. The right column is as wide as rate + amount + quantity */
-.settle{display:grid;grid-template-columns:1fr 320px;gap:36px;align-items:end;margin-top:4px}
+.settle{display:grid;grid-template-columns:1fr 320px;gap:40px;align-items:end;margin-top:4px}
 .sums2{display:grid}
-.sums2 .ln{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px;color:var(--ink-2)}
+.sums2 .ln{display:flex;justify-content:space-between;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);font-size:12px;color:var(--ink-2)}
 .sums2 .ln b{font:400 12px/1.5 var(--f-mono);color:var(--ink);font-variant-numeric:tabular-nums}
-.sums2 .tile{margin-top:14px}
-.sums2 .tile .th{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.sums2 .tile{margin-top:12px}
+.sums2 .tile .th{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .sums2 .tile .th .micro{margin:0}
-.sums2 .tile b{font-size:42px;display:block}
-.pay{display:grid;gap:10px}
+.sums2 .tile b{font-size:40px;display:block}
+.pay{display:grid;gap:8px}
 .pay .plate{display:grid}
-.pay .plate .pc{grid-template-columns:auto auto;justify-content:space-between;gap:10px 20px}
+.pay .plate .pc{grid-template-columns:auto auto;justify-content:space-between;gap:12px 20px}
 .page>.fns{margin-top:6px}
 /* thank-you note above the plate */
-.pay .ty{font-size:13.5px;line-height:1.45;color:var(--ink-2);letter-spacing:-.012em;margin-bottom:10px}
+.pay .ty{font-size:13px;line-height:1.45;color:var(--ink-2);letter-spacing:-.012em;margin-bottom:8px}
 .pay .ty b{color:var(--ink)}
 </style>
 <script src="../assets/charts.js"></script>
@@ -72,7 +72,7 @@
   <div class="rhead"><span class="lockup one" style="--m:16px"><i class="mk" data-m="notch"></i><span class="nm">Marlow Studio</span></span><span>Invoice</span><span>November 19, 2026</span></div>
 
   <div class="ihead">
-    <h1 class="h-hero" style="font-size:50px">Invoice.<br><em>Tern brand identity.</em></h1>
+    <h1 class="h-hero" style="font-size:48px">Invoice.<br><em>Tern brand identity.</em></h1>
     <div class="no"><span class="micro">Invoice number</span><span class="code">INV–0142</span></div>
   </div>
 

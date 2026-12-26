@@ -5,6 +5,7 @@
    - a figure whose chart overlaps the note or legend below it
    - an icon or mark name that does not exist in icons.js
    - the signal colour covering more than 5% of a page (aim for about 1%)
+   - text below the contrast floor: 4.5:1 under 24px (19px if 600), 3:1 above
    - sample names from the templates left in a piece made from one
    - a script error on the page (a chart that never drew)
    Add class "bleed" to art that is meant to run off the edge. A chart floating in a half-empty
@@ -60,6 +61,35 @@ window.addEventListener('load', () => setTimeout(() => {
     const nx = [...c.querySelectorAll('.note,.key,.method')].find(e => ch.compareDocumentPosition(e) & Node.DOCUMENT_POSITION_FOLLOWING);
     if (nx && nx.getBoundingClientRect().top < ch.getBoundingClientRect().bottom - 1) out.push(`card ${i + 1}: chart overlaps its note/legend`);
   });
+
+  // contrast: every element that holds text, against the first solid background behind it.
+  // Text over a gradient, an image or an orb is skipped (no single colour to measure against).
+  const rgb = c => { const m = c.match(/^rgba?\(([^)]+)\)/), k = c.match(/^color\(srgb ([^)]+)\)/);
+    if (m) { const v = m[1].split(/[\s,\/]+/).filter(Boolean).map(Number); return [v[0], v[1], v[2], v[3] ?? 1]; }
+    if (k) { const v = k[1].split(/[\s\/]+/).filter(Boolean).map(Number); return [v[0] * 255, v[1] * 255, v[2] * 255, v[3] ?? 1]; }
+    return null; };
+  const over = (f, b) => [0, 1, 2].map(i => f[i] * f[3] + b[i] * (1 - f[3])).concat(1);
+  const lum = c => { const [r, g, b] = c.slice(0, 3).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
+  const ground = e => { const stack = [];
+    for (let n = e; n && n.nodeType === 1; n = n.parentElement) { const cs = getComputedStyle(n);
+      if (cs.backgroundImage !== 'none' || parseFloat(cs.opacity) < 1 || n.matches('.orb,.orbx,.bleed,img,picture')) return null;
+      const c = rgb(cs.backgroundColor); if (c && c[3] > 0) { stack.push(c); if (c[3] >= 1) break; } }
+    let base = rgb(getComputedStyle(document.documentElement).backgroundColor) || [255, 255, 255, 1];
+    for (let i = stack.length - 1; i >= 0; i--) base = over(stack[i], base);
+    return base; };
+  const low = [];
+  document.querySelectorAll('body *:not(svg *):not(script):not(style)').forEach(e => {
+    if (![...e.childNodes].some(t => t.nodeType === 3 && t.textContent.trim())) return;
+    if (e.closest('.tip,[aria-hidden="true"]')) return;
+    const r = e.getBoundingClientRect(); if (!r.width || !r.height) return;
+    const cs = getComputedStyle(e); if (cs.visibility === 'hidden') return;
+    const fg = rgb(cs.color), bg = ground(e); if (!fg || !bg) return;
+    const a = lum(over(fg, bg)), b = lum(bg), ratio = (Math.max(a, b) + .05) / (Math.min(a, b) + .05);
+    const px = parseFloat(cs.fontSize), large = px >= 24 || (px >= 18.6 && parseInt(cs.fontWeight) >= 600);
+    const need = large ? 3 : 4.5;
+    if (ratio < need - .05) low.push(`"${e.textContent.trim().slice(0, 24)}" ${ratio.toFixed(1)}:1 (needs ${need}:1 at ${Math.round(px)}px)`);
+  });
+  if (low.length) out.push(`text below the contrast floor x${low.length}: ${low.slice(0, 3).join('; ')}`);
   const missing = [...document.querySelectorAll('[data-done="missing"]')].map(e => e.dataset.i || e.dataset.m);
   if (missing.length) out.push(`unknown icon or mark: ${[...new Set(missing)].join(', ')}`);
   if (!/\/(templates|examples)\//.test(location.pathname)) {

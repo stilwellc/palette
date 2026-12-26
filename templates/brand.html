@@ -9,28 +9,28 @@
 <link rel="stylesheet" href="../assets/style.css">
 <style>@page{size:1600px 1000px;margin:0}
 .slide{height:1000px!important;padding:48px 64px 40px!important;gap:20px!important}
-.bs{display:grid;gap:14px;flex:1 1 auto;min-height:0}
-.bx{background:var(--paper-2);border-radius:24px;box-shadow:var(--ring);padding:24px 26px;display:flex;flex-direction:column;min-height:0;min-width:0;position:relative}
+.bs{display:grid;gap:16px;flex:1 1 auto;min-height:0}
+.bx{background:var(--paper-2);border-radius:24px;box-shadow:var(--ring);padding:24px 24px;display:flex;flex-direction:column;min-height:0;min-width:0;position:relative}
 .bx>.micro{margin-bottom:6px}
-.bx>h3{font:600 20px/1.2 var(--f-sans);letter-spacing:-.022em}
-.bx>p,.bx .cap{font-size:13.5px;line-height:1.45;color:var(--ink-2);margin-top:6px}
+.bx>h3{font:600 19px/1.2 var(--f-sans);letter-spacing:-.022em}
+.bx>p,.bx .cap{font-size:13px;line-height:1.45;color:var(--ink-2);margin-top:6px}
 .bx .stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:40px}
 .gridbg{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:calc(100%/8) calc(100%/8);box-shadow:inset 0 0 0 1px var(--line-2)}
 .no{position:relative;display:grid;place-items:center;height:92px;border-radius:8px;background:var(--n6)}
 .no::after{content:"";position:absolute;right:10px;top:10px;width:14px;height:1.5px;background:var(--ink-2);transform:rotate(45deg);box-shadow:0 0 0 0 transparent}
 .no::before{content:"";position:absolute;right:10px;top:10px;width:14px;height:1.5px;background:var(--ink-2);transform:rotate(-45deg)}
-.nos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
-.nos small{display:block;font-size:11.5px;color:var(--ink-3);margin-top:6px;line-height:1.3}
+.nos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.nos small{display:block;font-size:11px;color:var(--ink-3);margin-top:6px;line-height:1.3}
 .ratio{display:flex;height:92px;border-radius:8px;overflow:hidden;box-shadow:var(--ring)}
 .ratio i{display:block}
 .sws{display:grid;grid-template-columns:repeat(var(--cols,6),1fr);gap:8px}
-.sws>div{font:400 10.5px/1.35 var(--f-mono);color:var(--ink-3)}
-.sws i{display:block;height:54px;border-radius:8px;margin-bottom:7px;box-shadow:var(--keyline)}
-.ts{display:grid;grid-template-columns:86px 1fr;gap:10px 16px;align-items:baseline}
-.ts small{font:400 10.5px/1.3 var(--f-mono);color:var(--ink-3)}
+.sws>div{font:400 11px/1.35 var(--f-mono);color:var(--ink-3)}
+.sws i{display:block;height:54px;border-radius:8px;margin-bottom:8px;box-shadow:var(--keyline)}
+.ts{display:grid;grid-template-columns:86px 1fr;gap:12px 16px;align-items:baseline}
+.ts small{font:400 11px/1.3 var(--f-mono);color:var(--ink-3)}
 .icons{display:grid;grid-template-columns:repeat(22,1fr);gap:16px 0;justify-items:center;color:var(--ink)}
 .icons .ic{--ic:22px}
-.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 </style>
 <script src="../assets/charts.js"></script>
 <script src="../assets/icons.js"></script>
@@ -47,22 +47,22 @@
       <div class="stage"><div class="gridbg" style="width:300px;height:300px"><i class="mk" data-m="split" style="--m:300px"></i></div></div>
       <p class="cap">Two half discs of radius 3.5, split by a gap of 0.8. Nothing else. If a mark needs a third shape, it is two marks.</p></div>
     <div class="bx"><span class="micro">Lockup</span><h3>Mark height is two lines of the name.</h3>
-      <div class="stage" style="flex-direction:column;gap:30px;align-items:flex-start;padding-left:20px">
+      <div class="stage" style="flex-direction:column;gap:32px;align-items:flex-start;padding-left:20px">
         <span class="lockup" style="--m:64px"><i class="mk" data-m="split"></i><span class="nm">halden<small>billing</small></span></span>
         <span class="lockup one" style="--m:40px"><i class="mk" data-m="split"></i><span class="nm">halden</span></span></div>
       <p class="cap">Lowercase, weight 600. The gap is 0.4 of the mark. The second line is the product, in grey.</p></div>
     <div class="bx"><span class="micro">Clear space and size</span><h3>Half the mark, on every side.</h3>
       <div class="stage"><span class="clearbox" style="--m:56px"><span class="lockup one" style="--m:56px"><i class="mk" data-m="split"></i><span class="nm">halden</span></span></span>
-        <div style="display:grid;gap:10px;justify-items:start"><span class="lockup one" style="--m:16px"><i class="mk" data-m="split"></i><span class="nm">halden</span></span><span class="micro">16 px minimum</span></div></div>
+        <div style="display:grid;gap:12px;justify-items:start"><span class="lockup one" style="--m:16px"><i class="mk" data-m="split"></i><span class="nm">halden</span></span><span class="micro">16 px minimum</span></div></div>
       <p class="cap">Once per page, in a corner. Once more, larger, on the last page.</p></div>
     <div class="bx" style="grid-column:span 2"><span class="micro">Not this</span><h3>The mark is never decorated.</h3>
       <div class="nos">
         <div><div class="no"><span class="lockup one" style="--m:30px;color:var(--signal)"><i class="mk" data-m="split" style="color:var(--signal)"></i><span class="nm">halden</span></span></div><small>Tinted with the signal colour</small></div>
         <div><div class="no" style="background:var(--cell-dawn)"><span class="lockup one" style="--m:30px"><i class="mk" data-m="split"></i><span class="nm">halden</span></span></div><small>Placed on a gradient or a photo</small></div>
         <div><div class="no"><span class="lockup one" style="--m:30px;transform:rotate(-8deg)"><i class="mk" data-m="split"></i><span class="nm">halden</span></span></div><small>Rotated, stretched or outlined</small></div>
-        <div><div class="no"><span class="row" style="gap:10px"><i class="mk" data-m="split" style="--m:22px"></i><i class="mk" data-m="split" style="--m:22px"></i><i class="mk" data-m="split" style="--m:22px"></i></span></div><small>Repeated as a pattern</small></div>
+        <div><div class="no"><span class="row" style="gap:12px"><i class="mk" data-m="split" style="--m:22px"></i><i class="mk" data-m="split" style="--m:22px"></i><i class="mk" data-m="split" style="--m:22px"></i></span></div><small>Repeated as a pattern</small></div>
       </div>
-      <p class="cap" style="margin-top:auto">Starting points in <span class="code">AS.mark</span>: <span class="row" id="marks" style="display:inline-flex;gap:14px;margin-left:10px;vertical-align:middle"></span></p></div>
+      <p class="cap" style="margin-top:auto">Starting points in <span class="code">AS.mark</span>: <span class="row" id="marks" style="display:inline-flex;gap:16px;margin-left:12px;vertical-align:middle"></span></p></div>
   </div>
   <div class="foot"><span>Halden is invented. The rules are the reusable part.</span><span>1</span></div>
 </section>
@@ -73,11 +73,11 @@
   <h1 class="h-slide" style="font-size:64px">Paper and ink. <em>One signal<span class="sdot"></span></em></h1>
   <div class="bs" style="grid-template-columns:1.25fr 1fr;grid-template-rows:auto 1fr">
     <div class="bx"><span class="micro">The ratio</span><h3>About 88 parts paper, 11 parts ink, 1 part signal.</h3>
-      <div class="ratio" style="margin-top:14px"><i style="width:88%;background:var(--paper)"></i><i style="width:11%;background:var(--ink)"></i><i style="width:1%;background:var(--signal)"></i></div>
+      <div class="ratio" style="margin-top:16px"><i style="width:88%;background:var(--paper)"></i><i style="width:11%;background:var(--ink)"></i><i style="width:1%;background:var(--signal)"></i></div>
       <p class="cap">The signal colour marks the one thing on the page that is live, new or the claim. One mark per view. A chart page may spend up to 5%. It never colours a headline, body text or the logo.</p></div>
     <div class="bx" style="grid-row:span 2"><span class="micro">Type</span><h3>One family. Size and grey do the work.</h3>
-      <div class="ts" style="margin-top:18px">
-        <small>Hero<br>112 / 600</small><div style="font:600 84px/.96 var(--f-sans);letter-spacing:-.045em">Ink. <span style="color:var(--ink-soft)">Grey.</span></div>
+      <div class="ts" style="margin-top:20px">
+        <small>Hero<br>112 / 600</small><div style="font:600 88px/.96 var(--f-sans);letter-spacing:-.045em">Ink. <span style="color:var(--ink-soft)">Grey.</span></div>
         <small>Slide head<br>72 / 600</small><div style="font:600 48px/1 var(--f-sans);letter-spacing:-.045em">The fact. <span style="color:var(--ink-soft)">The so what.</span></div>
         <small>Section<br>40 / 600</small><div style="font:600 32px/1.05 var(--f-sans);letter-spacing:-.032em">Where we started</div>
         <small>Lede<br>21 / 400</small><div style="font-size:19px;line-height:1.45;color:var(--ink-2);letter-spacing:-.018em">What shipped and what it did to the numbers.</div>
@@ -87,15 +87,15 @@
       </div>
       <p class="cap" style="margin-top:auto">Inter and Geist Mono, both open licensed. Tracking tightens as size grows: about −0.01em at 15 px, −0.045em at 72 px and up.</p></div>
     <div class="bx"><span class="micro">Tokens</span><h3>Six greys, one signal, four cells.</h3>
-      <div class="sws" style="--cols:7;margin-top:14px">
+      <div class="sws" style="--cols:7;margin-top:16px">
         <div><i style="background:var(--n1)"></i>ink<br><span data-tok="--n1"></span></div><div><i style="background:var(--n2)"></i>n2<br><span data-tok="--n2"></span></div><div><i style="background:var(--n3)"></i>n3<br><span data-tok="--n3"></span></div>
         <div><i style="background:var(--n4)"></i>n4<br><span data-tok="--n4"></span></div><div><i style="background:var(--n5)"></i>n5<br><span data-tok="--n5"></span></div><div><i style="background:var(--n6)"></i>n6<br><span data-tok="--n6"></span></div>
         <div><i style="background:var(--signal)"></i>signal<br><span data-tok="--signal"></span></div></div>
-      <div class="sws" style="--cols:7;margin-top:14px">
+      <div class="sws" style="--cols:7;margin-top:16px">
         <div><i style="background:var(--paper)"></i>paper<br><span data-tok="--paper"></span></div><div><i style="background:var(--paper-2)"></i>paper-2<br><span data-tok="--paper-2"></span></div><div><i style="background:var(--ground-2)"></i>ground-2<br><span data-tok="--ground-2"></span></div>
         <div><i style="background:var(--cell-dawn)"></i>cell<br>dawn</div><div><i style="background:var(--cell-mist)"></i>cell<br>mist</div><div><i style="background:var(--cell-sand)"></i>cell<br>sand</div><div><i style="background:var(--cell-moss)"></i>cell<br>moss</div></div>
-      <div class="row" style="margin-top:22px;gap:18px;align-items:center"><i class="orbx dawn" style="--o:96px"></i><i class="orbx mist" data-seed="4" style="--o:72px"></i><i class="orbx sand" data-seed="9" style="--o:56px"></i><i class="orbx moss" style="--o:56px"></i><i class="orbx tide" data-seed="5" style="--o:56px"></i><i class="orbx ink" data-seed="2" style="--o:56px"></i>
-        <p class="cap" style="flex:1;margin:0 0 0 10px"><b style="color:var(--ink)">Orbs.</b> A soft sphere is the one piece of art: a cover object, or the face of an agent, a voice or a product with no picture. One large orb per page. It never holds text.</p></div>
+      <div class="row" style="margin-top:24px;gap:20px;align-items:center"><i class="orbx dawn" style="--o:96px"></i><i class="orbx mist" data-seed="4" style="--o:72px"></i><i class="orbx sand" data-seed="9" style="--o:56px"></i><i class="orbx moss" style="--o:56px"></i><i class="orbx tide" data-seed="5" style="--o:56px"></i><i class="orbx ink" data-seed="2" style="--o:56px"></i>
+        <p class="cap" style="flex:1;margin:0 0 0 12px"><b style="color:var(--ink)">Orbs.</b> A soft sphere is the one piece of art: a cover object, or the face of an agent, a voice or a product with no picture. One large orb per page. It never holds text.</p></div>
       <p class="cap" style="margin-top:auto">Cells are backgrounds that hold one card or one statement. They never carry data. Sections change by ground, paper to ground-2, never by hue.</p></div>
   </div>
   <div class="foot"><span>In a severity piece the four severity colours take the place of the signal. The two never share a page.</span><span>2</span></div>
@@ -110,21 +110,21 @@
       <div class="stage" style="padding:8px 0"><div style="position:relative;width:216px;height:216px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:9px 9px;box-shadow:inset 0 0 0 1px var(--line-2)">
         <div style="position:absolute;inset:27px;box-shadow:inset 0 0 0 1px var(--signal);opacity:.9"></div><i class="ic" data-i="shield-check" data-stroke="1.5" style="--ic:216px;position:absolute;inset:0"></i></div></div>
       <p class="cap">24 grid, live area 3 to 21. Stroke 1.5, round caps and joins. Lines, arcs and rounded rectangles only.</p></div>
-    <div class="bx"><span class="micro">The set</span><h3 id="icount"></h3><div class="icons" id="icons" style="margin-top:18px"></div>
+    <div class="bx"><span class="micro">The set</span><h3 id="icount"></h3><div class="icons" id="icons" style="margin-top:20px"></div>
       <p class="cap" style="margin-top:auto">Sizes 16, 20 and 24. The stroke thickens as the icon shrinks. In a disc the glyph is half the disc:
-        <span class="row" style="display:inline-flex;margin-left:10px;gap:8px;vertical-align:middle"><span class="idisc" style="--d:32px"><i class="ic" data-i="bell"></i></span><span class="idisc ink" style="--d:32px"><i class="ic" data-i="bolt"></i></span><span class="idisc ring" style="--d:32px"><i class="ic" data-i="key"></i></span><span class="idisc sq" style="--d:32px"><i class="ic" data-i="waveform"></i></span></span></p></div>
+        <span class="row" style="display:inline-flex;margin-left:12px;gap:8px;vertical-align:middle"><span class="idisc" style="--d:32px"><i class="ic" data-i="bell"></i></span><span class="idisc ink" style="--d:32px"><i class="ic" data-i="bolt"></i></span><span class="idisc ring" style="--d:32px"><i class="ic" data-i="key"></i></span><span class="idisc sq" style="--d:32px"><i class="ic" data-i="waveform"></i></span></span></p></div>
     <div class="bx" style="grid-row:span 2"><span class="micro">Labels</span><h3>Small type that says exactly what a thing is.</h3>
-      <div style="display:grid;gap:18px;margin-top:18px">
+      <div style="display:grid;gap:20px;margin-top:20px">
         <div class="row"><span class="tagx">Live</span><span class="tagx line">Beta</span><span class="tagx sigc">Hold</span><span class="spill">Draft</span><span class="code">HD–04<sup>2.5</sup></span></div>
         <div class="plate" style="justify-self:start"><div class="ph"><b>HD–04</b><em class="sig">v2.5</em></div><span>rating engine, fourth generation</span>
           <div class="pc"><span><b>region</b>eu-north</span><span><b>built</b>2026-08-12</span><span><b>owner</b>platform</span></div></div>
         <div class="vers"><div><b>HD–04</b><i></i><em>2.5</em></div><div><b>HD–03</b><i></i><span>1.9</span></div><div><b>HD–02</b><i></i><span>1.4</span></div></div>
-        <div class="row"><span class="keyg">1</span><span class="keyg">2</span><span class="keyg on">3</span><span class="keyg">4</span><span class="ports" style="margin-left:14px"><i class="on"></i><i class="on"></i><i class="s"></i><i></i><i></i></span></div>
+        <div class="row"><span class="keyg">1</span><span class="keyg">2</span><span class="keyg on">3</span><span class="keyg">4</span><span class="ports" style="margin-left:16px"><i class="on"></i><i class="on"></i><i class="s"></i><i></i><i></i></span></div>
         <span class="legend4"><span><i></i>this year</span><span><i class="g2"></i>last year</span><span><i class="g3"></i>peers</span><span><i class="s"></i>now</span></span>
       </div>
       <p class="cap" style="margin-top:auto">Codes are two letters, an en dash and a number. Tags are square-cornered so they never read as buttons, which are pills.</p></div>
     <div class="bx" style="grid-column:span 2"><span class="micro">Readouts</span><h3>A number can be drawn, not only set.</h3>
-      <div class="stage" style="justify-content:space-between;gap:36px;padding-top:6px">
+      <div class="stage" style="justify-content:space-between;gap:40px;padding-top:6px">
         <div id="r1"></div><div id="r2" style="flex:1;max-width:520px"></div><div id="r3" style="width:150px"></div></div></div>
   </div>
   <div class="foot"><span>Every icon and mark here was drawn for this skill. None is taken from another set.</span><span>3</span></div>

@@ -53,6 +53,7 @@ scripts/render.sh   HTML → PDF (headless Chrome) → PNG per page, plus the la
 scripts/pptx.py     HTML → PowerPoint / Google Slides. --editable: real text boxes over a text-free picture
 scripts/data.py     CSV, TSV, JSON or .xlsx → a data file the page charts from, plus a summary of the numbers
 scripts/snapshot.sh visual regression against tests/snapshots (CI)
+scripts/scale.mjs   spacing and type scale check (--fix snaps stray values)
 scripts/animate.sh  an animation page (templates/pitch.html) → looping GIF
 local/              private, gitignored: NOTES.md, branded templates, research (optional)
 ```
@@ -140,6 +141,9 @@ if it could reasonably be either a deck or a doc.
      names are left in, or the signal colour covers more than 5% of a page. Fix it: shorten the text, lower a chart's `H`, or move a block to the next page.
      Don't shrink type below the doc scale.
    * Don't pipe its output into `head`: that kills the script before the PNG step.
+   * Any padding, margin, gap or font size you wrote by hand must be on the scales:
+     `node ${CLAUDE_SKILL_DIR}/scripts/scale.mjs <file.html>` lists the strays, `--fix` snaps them.
+     The page check also fails text below the contrast floor (4.5:1 under 24px).
 6. **Look at every PNG** with Read. Check for label collisions, a headline wrapping to an orphan
    word, empty bottom space on a page (fill it or end the page earlier), a chart floating in a
    half-empty card (raise its `H` or `rowH`; render.sh prints a `note:` line when it sees one), and
@@ -178,6 +182,9 @@ if it could reasonably be either a deck or a doc.
   section inside a light piece, or the reverse.
 * In a light piece paper is always cream; emphasis comes from ink weight, the tile ramp
   (ink, stone, grey), the part band gradient, one colour cell and soft orbs.
+* Space and type come from two scales (`reference/style-guide.md`, "Spacing, type and grid"):
+  spacing 2 to 128 on a 4px base, type 11 to 112. Closer means related: the gap inside a group is
+  smaller than the gap around it. Align blocks to the format's grid (`.g12`, `.g24` with `.sp-N`).
 * Shapes nest: inside a 24px card, inner corners are 6 to 8px or full pills. Controls are pills,
   tags are square. Icons are one line weight, one idea each.
 * Art is one orb (`.orbx`): a soft gradient sphere on a cover, opener or quote, or as the face of

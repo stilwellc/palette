@@ -14,31 +14,31 @@
 <style>@page{size:1600px 1100px;margin:0}
 /* layout glue only: the row of phones, captions, and sizes the phone needs for touch */
 .canvas{--z:.96}
-.phones{flex:1;min-height:0;display:flex;justify-content:center;align-items:center;gap:92px}
-.phone{display:flex;flex-direction:column;gap:18px;width:calc(414px*var(--z))}
+.phones{flex:1;min-height:0;display:flex;justify-content:center;align-items:center;gap:96px}
+.phone{display:flex;flex-direction:column;gap:20px;width:calc(414px*var(--z))}
 .phone .device{zoom:var(--z)}
 .cap{display:grid;gap:6px;padding:0 12px}
 .cap p{font-size:14px;line-height:1.4;color:var(--ink-3)}
-.mnum{font:600 52px/1 var(--f-sans);letter-spacing:-.045em;font-variant-numeric:tabular-nums}
-.mnum.md{font-size:30px;letter-spacing:-.035em}
-.msub{font-size:13.5px;line-height:1.35;color:var(--ink-3)}
+.mnum{font:600 48px/1 var(--f-sans);letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.mnum.md{font-size:28px;letter-spacing:-.035em}
+.msub{font-size:13px;line-height:1.35;color:var(--ink-3)}
 .mrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.mcard h3{font:600 16px/1.2 var(--f-sans);letter-spacing:-.018em}
+.mcard h3{font:600 15px/1.2 var(--f-sans);letter-spacing:-.018em}
 .mhead .idisc,.mbar .idisc{--d:44px}
 .mbar{display:flex;justify-content:space-between;padding:6px 16px 0}
 .mbody>.micro{padding:6px 6px 0;margin-bottom:-4px}
 .scr .seg{display:flex}
-.scr .seg a{flex:1;text-align:center;padding:12px 0;font-size:13.5px}
+.scr .seg a{flex:1;text-align:center;padding:12px 0;font-size:13px}
 .mlist .end b{font-weight:500;color:var(--ink)}
 .mlist .tt{display:flex;align-items:center;gap:8px}
 .sheet h2{font:600 24px/1.1 var(--f-sans);letter-spacing:-.03em;margin-top:6px}
 .sheet h2 em{font-style:normal;color:var(--ink-soft)}
-.sheet p{font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.sheet p{font-size:14px;line-height:1.45;color:var(--ink-2)}
 .sheet .mlist{background:var(--paper)}
 .sheet .toggle{zoom:1.5}
 .sheet .toggle::after{box-shadow:none}   /* a blurred shadow prints as a grey box */
 .sheet .acts{display:grid;gap:8px;margin-top:4px}
-.sheet .acts .btn{justify-content:center;height:50px;font-size:16px}
+.sheet .acts .btn{justify-content:center;height:50px;font-size:15px}
 </style>
 <script src="../assets/charts.js"></script>
 <script src="../assets/icons.js"></script>
@@ -66,7 +66,7 @@
           <div class="mcard">
             <div class="mrow"><span class="micro">November usage</span><span class="spill">12 days left</span></div>
             <div class="mnum" style="margin-top:12px">$4,218</div>
-            <p class="msub" style="margin:6px 0 10px">Forecast $6,400 against a $7,000 plan</p>
+            <p class="msub" style="margin:6px 0 12px">Forecast $6,400 against a $7,000 plan</p>
             <div id="h-area"></div>
           </div>
           <div class="mcard">
